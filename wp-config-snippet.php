@@ -3,22 +3,22 @@
  * Crowdol / Vercel login bridge: settings for wp-config.php on the WordPress origin.
  *
  * Paste ABOVE the line "/* That's all, stop editing! Happy publishing. *\/".
- * Replace crowdol.com with your public (Vercel) domain.
+ * Public site: https://crowdol.vercel.app (change it here if you later add a custom domain).
  */
 
 // 1. WordPress should present itself under the public Vercel address.
-define( 'WP_HOME',    'https://crowdol.com' );
-define( 'WP_SITEURL', 'https://crowdol.com' );
+define( 'WP_HOME',    'https://crowdol.vercel.app' );
+define( 'WP_SITEURL', 'https://crowdol.vercel.app' );
 
 // 2. Same cookie names whether a request arrives through Vercel or directly.
-define( 'COOKIEHASH', md5( 'https://crowdol.com' ) );
+define( 'COOKIEHASH', md5( 'https://crowdol.vercel.app' ) );
 
 // 3. Always use HTTPS for login and admin.
 define( 'FORCE_SSL_ADMIN', true );
 
 // 4. Trust the forwarded host and protocol, but only for your own domains,
 //    so a stranger cannot spoof them by calling the origin directly.
-$crowdol_public_hosts = array( 'crowdol.com', 'www.crowdol.com' );
+$crowdol_public_hosts = array( 'crowdol.vercel.app' );
 if ( ! empty( $_SERVER['HTTP_X_FORWARDED_HOST'] ) ) {
 	$crowdol_forwarded = strtolower( trim( explode( ',', $_SERVER['HTTP_X_FORWARDED_HOST'] )[0] ) );
 	if ( in_array( $crowdol_forwarded, $crowdol_public_hosts, true ) ) {

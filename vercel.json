@@ -1,10 +1,40 @@
 {
   "rewrites": [
-    { "source": "/wp-admin",            "destination": "https://cms.example.com/wp-admin/" },
-    { "source": "/wp-admin/:path*",     "destination": "https://cms.example.com/wp-admin/:path*" },
-    { "source": "/wp-login.php",        "destination": "https://cms.example.com/wp-login.php" },
-    { "source": "/wp-json/:path*",      "destination": "https://cms.example.com/wp-json/:path*" },
-    { "source": "/wp-includes/:path*",  "destination": "https://cms.example.com/wp-includes/:path*" },
-    { "source": "/wp-content/:path*",   "destination": "https://cms.example.com/wp-content/:path*" }
+    {
+      "source": "/wp-admin",
+      "destination": "https://cms.example.com/wp-admin/"
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "https://cms.example.com/wp-admin/:path*"
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "https://cms.example.com/wp-login.php"
+    },
+    {
+      "source": "/wp-json/:path*",
+      "destination": "https://cms.example.com/wp-json/:path*"
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "https://cms.example.com/wp-includes/:path*"
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "https://cms.example.com/wp-content/:path*"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/login",
+      "destination": "/wp-login.php",
+      "permanent": false
+    },
+    {
+      "source": "/wp-login",
+      "destination": "/wp-login.php",
+      "permanent": false
+    }
   ]
 }

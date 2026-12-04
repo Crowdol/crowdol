@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/wp-admin", "destination": "https://dev-crowdol.pantheonsite.io/wp-admin/", "permanent": false },
+    { "source": "/wp-admin/:path*", "destination": "https://dev-crowdol.pantheonsite.io/wp-admin/:path*", "permanent": false },
+    { "source": "/wp-login.php", "destination": "https://dev-crowdol.pantheonsite.io/wp-login.php", "permanent": false }
+  ]
+}

@@ -2,27 +2,27 @@
   "rewrites": [
     {
       "source": "/wp-admin",
-      "destination": "https://cms.example.com/wp-admin/"
+      "destination": "https://crowdol.vercel.app/wp-admin/"
     },
     {
       "source": "/wp-admin/:path*",
-      "destination": "https://cms.example.com/wp-admin/:path*"
+      "destination": "https://crowdol.vercel.app/wp-admin/:path*"
     },
     {
       "source": "/wp-login.php",
-      "destination": "https://cms.example.com/wp-login.php"
+      "destination": "https://crowdol.vercel.app/wp-login.php"
     },
     {
       "source": "/wp-json/:path*",
-      "destination": "https://cms.example.com/wp-json/:path*"
+      "destination": "https://crowdol.vercel.app/wp-json/:path*"
     },
     {
       "source": "/wp-includes/:path*",
-      "destination": "https://cms.example.com/wp-includes/:path*"
+      "destination": "https://crowdol.vercel.app/wp-includes/:path*"
     },
     {
       "source": "/wp-content/:path*",
-      "destination": "https://cms.example.com/wp-content/:path*"
+      "destination": "https://crowdol.vercel.app/wp-content/:path*"
     }
   ],
   "redirects": [
